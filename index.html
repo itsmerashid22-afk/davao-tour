@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Davao: The Tour | Al Rashid Sayre</title>
+<meta name="description" content="A photo documentary of my tour in Davao City, by Al Rashid Sayre.">
+<meta name="theme-color" content="#060b0c">
+<meta property="og:title" content="Davao: The Tour">
+<meta property="og:description" content="A photo documentary of my tour in Davao City, by Al Rashid Sayre.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="ash" aria-hidden="true"></canvas>
+
+<nav class="pill" aria-label="Sections">
+  <a href="#home" class="on">Home</a><a href="#itinerary">Episodes</a><a href="#gallery">Gallery</a><a href="#cast">Cast</a>
+</nav>
+
+<header id="home" class="hero">
+  <svg class="backdrop" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#030708"/><stop offset=".5" stop-color="#0a2427"/><stop offset=".82" stop-color="#3a1b12"/><stop offset="1" stop-color="#9a4115"/>
+      </linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#ff7a2f" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a2f" stop-opacity="0"/></radialGradient>
+      <filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <circle cx="1060" cy="470" r="460" fill="url(#glow)"/>
+    <circle cx="1180" cy="260" r="150" fill="none" stroke="#ff9a4a" stroke-opacity=".25" stroke-width="22"/>
+    <circle cx="1180" cy="260" r="118" fill="#02060a" stroke="#ffb06a" stroke-width="4"/>
+    <path d="M420 900 690 610 760 575 820 520 900 455 960 380 1010 335 1045 352 1075 335 1120 380 1190 470 1260 540 1350 620 1520 900Z" fill="#06110f"/>
+    <path d="M1010 335 1045 352 1075 335 1060 366 1030 366Z" fill="#ff7a2f" filter="url(#blur)"/>
+    <path class="bolt" d="M300 0 268 170 332 182 246 392" fill="none" stroke="#d8ffc9" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M0 900V800h70V760h50V810h60V730h46V790h70V770h60V820h90V750h40V800h80V780h70V830h100V760h50V800h90V740h56V790h70V770h80V820h90V780h70V810h80V750h50V800h110V770h60V830h90V790h70V810h110V900Z" fill="#030708"/>
+  </svg>
+
+  <div class="hero-in">
+    <h1 class="logo" id="logo">DAVAO</h1>
+    <p class="sub" id="sub">THE TOUR</p>
+    <p class="genres" id="genres"></p>
+    <p class="badge" id="badge"></p>
+    <div class="actions">
+      <button class="play" id="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Start the tour</button>
+      <button class="ic" id="share" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button class="ic" id="save" aria-label="Save as PDF" title="Save as PDF"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg></button>
+      <button class="ic" id="view" aria-label="Open the gallery" title="Open the gallery"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+    </div>
+    <p class="meta" id="meta"></p>
+    <p class="dir">Directed by <b id="director"></b></p>
+    <p class="desc" id="desc"></p>
+  </div>
+  <aside class="info" id="info" aria-label="Tour details"></aside>
+</header>
+
+<main>
+  <section id="itinerary"><h2>Episodes</h2><div class="days" id="days"></div></section>
+  <section id="gallery"><h2>Gallery</h2><div class="grid" id="grid"></div></section>
+  <section id="cast"><h2>Cast</h2><div class="cast" id="castRow"></div></section>
+</main>
+<footer id="foot"></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-label="Photo viewer">
+  <button class="lb-x" id="lbx" aria-label="Close">&times;</button>
+  <button class="lb-n" id="lbp" aria-label="Previous">&#8249;</button>
+  <figure id="lbf"></figure>
+  <button class="lb-n" id="lbn" aria-label="Next">&#8250;</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
